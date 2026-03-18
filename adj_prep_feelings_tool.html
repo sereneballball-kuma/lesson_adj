@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adjective + Preposition ✨ Feelings</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rose: #f4a7b9;
+  --rose-deep: #e07a9a;
+  --blush: #fce4ec;
+  --lilac: #e8d5f5;
+  --lilac-deep: #b89fd4;
+  --mint: #d4f0e8;
+  --mint-deep: #7ec8b0;
+  --cream: #fffaf5;
+  --gold: #f7c873;
+  --ink: #3d2b3d;
+  --ink-soft: #6b4c6b;
+  --white: #ffffff;
+  --shadow: rgba(180, 120, 160, 0.18);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 40%, #e8eaf6 100%);
+  min-height: 100vh;
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* Decorative dots bg */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: radial-gradient(circle, rgba(244,167,185,0.25) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+  pointer-events: none; z-index: 0;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+  position: relative; z-index: 1;
+}
+
+/* ── HEADER ── */
+.header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+.header-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--rose), var(--lilac-deep));
+  color: white;
+  font-family: 'Caveat', cursive;
+  font-size: 1rem;
+  padding: 4px 18px;
+  border-radius: 40px;
+  margin-bottom: 10px;
+  letter-spacing: .5px;
+}
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.7rem, 5vw, 2.6rem);
+  color: var(--rose-deep);
+  line-height: 1.15;
+}
+.header h1 span { color: var(--lilac-deep); font-style: italic; }
+.header p {
+  color: var(--ink-soft);
+  font-size: .95rem;
+  margin-top: 6px;
+}
+.deco-row { font-size: 1.3rem; margin: 6px 0; letter-spacing: 4px; }
+
+/* ── SCORE BAR ── */
+.scorebar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+.score-pill {
+  background: white;
+  border-radius: 40px;
+  padding: 6px 20px;
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  box-shadow: 0 2px 10px var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.score-pill .num { color: var(--rose-deep); font-size: 1.15rem; }
+
+/* ── TABS ── */
+.tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.tab-btn {
+  background: white;
+  border: 2.5px solid var(--rose);
+  border-radius: 40px;
+  padding: 8px 22px;
+  font-family: 'Nunito', sans-serif;
+  font-size: .92rem;
+  font-weight: 800;
+  color: var(--rose-deep);
+  cursor: pointer;
+  transition: all .25s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tab-btn:hover { background: var(--blush); transform: translateY(-2px); }
+.tab-btn.active {
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 4px 16px rgba(224,122,154,.35);
+  transform: translateY(-2px);
+}
+
+/* ── PANELS ── */
+.panel { display: none; }
+.panel.active { display: block; animation: fadeIn .4s ease; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+
+/* ── CARD ── */
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 24px var(--shadow);
+  margin-bottom: 20px;
+  border: 1.5px solid rgba(244,167,185,.3);
+}
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  color: var(--rose-deep);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── LEARN: preposition sections ── */
+.prep-section { margin-bottom: 24px; }
+.prep-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.prep-badge {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 4px 20px;
+  border-radius: 40px;
+  color: white;
+}
+.of-badge  { background: linear-gradient(135deg, #f4a7b9, #e07a9a); }
+.with-badge{ background: linear-gradient(135deg, #b89fd4, #9b7fc4); }
+.about-badge{ background: linear-gradient(135deg, #7ec8b0, #5cb89e); }
+.by-badge  { background: linear-gradient(135deg, #f7c873, #e8a940); }
+
+.adj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.adj-card {
+  border-radius: 14px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: all .22s;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+.adj-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px var(--shadow); }
+.of-card   { background: #fff0f4; border-color: #fcd0dc; }
+.with-card { background: #f5f0fc; border-color: #ddd0f0; }
+.about-card{ background: #f0faf7; border-color: #c0e8dc; }
+.by-card   { background: #fffbf0; border-color: #fce8b0; }
+.adj-name {
+  font-weight: 800;
+  font-size: 1rem;
+  margin-bottom: 3px;
+}
+.adj-prep { font-size: .8rem; color: var(--ink-soft); opacity: .7; }
+.adj-example {
+  font-size: .83rem;
+  color: var(--ink-soft);
+  margin-top: 6px;
+  font-style: italic;
+  display: none;
+  line-height: 1.4;
+}
+.adj-card.flipped .adj-example { display: block; }
+.adj-card .hear-btn {
+  position: absolute; top: 8px; right: 8px;
+  background: none; border: none; cursor: pointer;
+  font-size: 1rem; opacity: .6; transition: opacity .2s;
+}
+.adj-card .hear-btn:hover { opacity: 1; }
+.flip-hint {
+  font-size: .75rem;
+  color: var(--ink-soft);
+  opacity: .5;
+  font-family: 'Caveat', cursive;
+  text-align: right;
+  margin-top: -8px;
+  margin-bottom: 6px;
+}
+
+/* ── TIPS ── */
+.tip-card {
+  background: linear-gradient(135deg, #fff0f4, #f5f0fc);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  border-left: 5px solid var(--rose);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.tip-icon { font-size: 1.8rem; flex-shrink: 0; }
+.tip-title { font-weight: 800; font-size: .95rem; margin-bottom: 4px; color: var(--rose-deep); }
+.tip-body { font-size: .88rem; color: var(--ink-soft); line-height: 1.6; }
+.tip-body b { color: var(--ink); }
+.tip-card:nth-child(2) { border-color: var(--lilac-deep); }
+.tip-card:nth-child(3) { border-color: var(--mint-deep); }
+.tip-card:nth-child(4) { border-color: var(--gold); }
+.tip-card:nth-child(5) { border-color: #c090d0; }
+
+.colour-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+.colour-cell {
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+  font-weight: 800;
+  font-size: .82rem;
+}
+.c-of    { background: #ffe0ea; color: #c05070; }
+.c-with  { background: #ecdff8; color: #7040a0; }
+.c-about { background: #d8f2ea; color: #307060; }
+.c-by    { background: #fff3d0; color: #a07020; }
+
+/* ── QUIZ shared ── */
+.q-counter {
+  font-size: .8rem;
+  color: var(--ink-soft);
+  font-weight: 700;
+  text-align: right;
+  margin-bottom: 10px;
+  font-family: 'Caveat', cursive;
+  font-size: 1rem;
+}
+.q-stem {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+.q-stem .blank {
+  display: inline-block;
+  border-bottom: 3px solid var(--rose-deep);
+  min-width: 80px;
+  text-align: center;
+  color: var(--rose-deep);
+}
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+@media(max-width:480px){ .options-grid { grid-template-columns: 1fr; } }
+.opt-btn {
+  background: var(--blush);
+  border: 2.5px solid var(--rose);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-family: 'Nunito', sans-serif;
+  font-size: .92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s;
+  text-align: left;
+  color: var(--ink);
+}
+.opt-btn:hover:not(:disabled) { background: var(--rose); color: white; transform: translateY(-2px); }
+.opt-btn.correct { background: #d4f5e2; border-color: #5cb88a; color: #2d7050; }
+.opt-btn.wrong   { background: #fde8e8; border-color: #e08080; color: #903030; }
+.opt-btn:disabled { cursor: default; }
+
+.feedback-box {
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  font-weight: 700;
+  font-size: .95rem;
+  display: none;
+}
+.feedback-box.correct { background: #d4f5e2; color: #2d7050; display: block; }
+.feedback-box.wrong   { background: #fde8e8; color: #903030; display: block; }
+
+.next-btn, .submit-btn, .restart-btn, .check-btn {
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  color: white;
+  border: none;
+  border-radius: 40px;
+  padding: 10px 28px;
+  font-family: 'Nunito', sans-serif;
+  font-size: .95rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(224,122,154,.4);
+  transition: all .22s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.next-btn:hover, .submit-btn:hover, .restart-btn:hover, .check-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(224,122,154,.5);
+}
+
+/* fill in blank input */
+.fill-input {
+  border: 2.5px solid var(--rose);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  width: 100%;
+  max-width: 300px;
+  outline: none;
+  transition: border-color .2s;
+  color: var(--ink);
+}
+.fill-input:focus { border-color: var(--rose-deep); }
+
+/* Proofreading */
+.proof-sentence {
+  font-size: 1.02rem;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+.proof-word {
+  display: inline;
+  border-bottom: 2px dashed transparent;
+  cursor: pointer;
+  border-radius: 3px;
+  padding: 1px 2px;
+  transition: all .15s;
+}
+.proof-word:hover { background: #ffe0ea; border-bottom-color: var(--rose-deep); }
+.proof-word.selected { background: var(--rose); color: white; border-radius: 4px; }
+.proof-word.error-found { background: #fde8e8; border-bottom: 2px solid #e08080; }
+.proof-word.correct-pick { background: #d4f5e2; border-bottom: 2px solid #5cb88a; }
+
+.proof-correction {
+  display: none;
+  margin-top: 12px;
+}
+.proof-correction.show { display: block; }
+.corr-input {
+  border: 2px solid var(--rose);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: .95rem;
+  font-family: 'Nunito', sans-serif;
+  width: 200px;
+  outline: none;
+  margin-right: 8px;
+}
+.proof-hint {
+  font-size: .82rem;
+  color: var(--ink-soft);
+  margin-top: 6px;
+  font-style: italic;
+}
+
+/* Results */
+.result-splash {
+  text-align: center;
+  padding: 30px 20px;
+}
+.result-emoji { font-size: 4rem; margin-bottom: 10px; }
+.result-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--rose-deep);
+  margin-bottom: 8px;
+}
+.result-score {
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  margin-bottom: 20px;
+}
+.result-bar-wrap { background: #f0d0da; border-radius: 40px; height: 14px; margin: 14px 0; overflow: hidden; }
+.result-bar { height: 100%; border-radius: 40px; background: linear-gradient(90deg, var(--rose), var(--rose-deep)); transition: width 1s ease; }
+
+/* Matching drag */
+.match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.match-col { display: flex; flex-direction: column; gap: 8px; }
+.match-item {
+  border-radius: 12px; padding: 10px 14px;
+  font-weight: 700; font-size: .9rem;
+  cursor: pointer; transition: all .2s;
+  text-align: center; user-select: none;
+}
+.match-left  { background: var(--blush); border: 2.5px solid var(--rose); color: var(--rose-deep); }
+.match-right { background: var(--lilac); border: 2.5px solid var(--lilac-deep); color: var(--lilac-deep); }
+.match-item.selected { box-shadow: 0 0 0 3px var(--gold); transform: translateY(-2px); }
+.match-item.matched-ok  { background: #d4f5e2; border-color: #5cb88a; color: #2d7050; cursor: default; }
+.match-item.matched-err { background: #fde8e8; border-color: #e08080; color: #903030; }
+
+/* Section separator */
+.section-sep {
+  border: none; border-top: 2px dashed var(--rose);
+  margin: 24px 0; opacity: .4;
+}
+
+/* Progress dots */
+.prog-dots { display: flex; gap: 6px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap; }
+.prog-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #e8c8d4; transition: background .3s;
+}
+.prog-dot.done  { background: var(--rose-deep); }
+.prog-dot.active{ background: var(--gold); }
+
+/* Nav between quiz questions */
+.quiz-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+/* Confetti */
+.confetti-piece {
+  position: fixed;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  animation: confettiFall linear forwards;
+}
+@keyframes confettiFall {
+  0%   { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh)  rotate(720deg); opacity: 0; }
+}
+
+/* Emoji reaction */
+.reaction {
+  position: fixed;
+  font-size: 2rem;
+  pointer-events: none;
+  z-index: 9998;
+  animation: floatUp .9s ease forwards;
+}
+@keyframes floatUp {
+  0%   { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-80px) scale(1.4); opacity: 0; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-badge">✨ Feelings & Emotions</div>
+    <h1>Adjective + <span>Preposition</span></h1>
+    <div class="deco-row">🌸 💜 🌷 🌟 🦋</div>
+    <p>Learn, memorise and practise adjective + preposition combinations!</p>
+  </div>
+
+  <!-- SCORE BAR -->
+  <div class="scorebar">
+    <div class="score-pill">🌟 Stars: <span class="num" id="totalStars">0</span></div>
+    <div class="score-pill">💪 Streak: <span class="num" id="streak">0</span></div>
+    <div class="score-pill">✅ Correct: <span class="num" id="totalCorrect">0</span></div>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('learn')">📖 Learn</button>
+    <button class="tab-btn" onclick="showTab('tips')">💡 Tips</button>
+    <button class="tab-btn" onclick="showTab('mcq')">🎯 Match &amp; Choose</button>
+    <button class="tab-btn" onclick="showTab('fill')">✏️ Fill In</button>
+    <button class="tab-btn" onclick="showTab('proof')">🔍 Proofread</button>
+  </div>
+
+  <!-- ══════════════ LEARN ══════════════ -->
+  <div id="tab-learn" class="panel active">
+    <div class="card">
+      <div class="card-title">📚 Tap a card to see an example sentence — then tap again to flip back!</div>
+      <div class="flip-hint">Tap to flip 🔄 • Press 🔊 to hear</div>
+
+      <!-- OF -->
+      <div class="prep-section">
+        <div class="prep-header">
+          <div class="prep-badge of-badge">adjective + OF</div>
+        </div>
+        <div class="adj-grid" id="grid-of"></div>
+      </div>
+
+      <!-- WITH -->
+      <div class="prep-section">
+        <div class="prep-header">
+          <div class="prep-badge with-badge">adjective + WITH</div>
+        </div>
+        <div class="adj-grid" id="grid-with"></div>
+      </div>
+
+      <!-- ABOUT -->
+      <div class="prep-section">
+        <div class="prep-header">
+          <div class="prep-badge about-badge">adjective + ABOUT</div>
+        </div>
+        <div class="adj-grid" id="grid-about"></div>
+      </div>
+
+      <!-- BY -->
+      <div class="prep-section">
+        <div class="prep-header">
+          <div class="prep-badge by-badge">adjective + BY</div>
+        </div>
+        <div class="adj-grid" id="grid-by"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ TIPS ══════════════ -->
+  <div id="tab-tips" class="panel">
+    <div class="card">
+      <div class="card-title">💡 How to Remember Adjective + Preposition</div>
+
+      <div class="tip-card">
+        <div class="tip-icon">🎨</div>
+        <div>
+          <div class="tip-title">Colour-code by preposition</div>
+          <div class="tip-body">
+            Assign a colour to each preposition — <b>pink for OF</b>, <b>purple for WITH</b>, <b>green for ABOUT</b>, <b>gold for BY</b>. When you write them in your notes, use those colours every time!
+          </div>
+          <div class="colour-grid">
+            <div class="colour-cell c-of">🌸 OF<br><small>proud, scared, jealous…</small></div>
+            <div class="colour-cell c-with">💜 WITH<br><small>pleased, furious, satisfied…</small></div>
+            <div class="colour-cell c-about">🌿 ABOUT<br><small>nervous, worried, excited…</small></div>
+            <div class="colour-cell c-by">⭐ BY<br><small>surprised, shocked, impressed…</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-icon">🧠</div>
+        <div>
+          <div class="tip-title">The "Feeling Target" trick</div>
+          <div class="tip-body">
+            Think about <b>who or what</b> the feeling is directed at:<br>
+            • <b>OF</b> — feeling comes <i>from something</i> (the source): scared <b>of</b> spiders 🕷️<br>
+            • <b>WITH</b> — feeling is about a <i>person</i>: angry <b>with</b> my brother 👦<br>
+            • <b>ABOUT</b> — feeling is about a <i>topic or situation</i>: worried <b>about</b> the test 📝<br>
+            • <b>BY</b> — feeling is caused by something <i>that happens to you</i>: surprised <b>by</b> the party 🎉
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-icon">📖</div>
+        <div>
+          <div class="tip-title">Write your own story sentences</div>
+          <div class="tip-body">
+            Don't just memorise the example — write a <b>real sentence about your own life</b> using each combination. Your brain remembers things that feel personal! Try: <i>"I am excited <b>about</b> my birthday party."</i>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-icon">🎵</div>
+        <div>
+          <div class="tip-title">Chant them like a song</div>
+          <div class="tip-body">
+            Group them into a rhythm: <b>"Proud OF, ashamed OF, scared OF, bored OF — jealous OF, terrified OF, tired OF, sick OF!"</b> Chanting with a clapping beat really works for memory 👏
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-icon">🔁</div>
+        <div>
+          <div class="tip-title">Spaced repetition: Review, don't re-read</div>
+          <div class="tip-body">
+            Each day, cover the preposition column and try to recall it. <b>Testing yourself</b> is far more powerful than re-reading. Use the practice tabs on this app — little and often beats marathon cramming! ✨
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ MCQ / MATCHING ══════════════ -->
+  <div id="tab-mcq" class="panel">
+    <div class="card">
+      <div class="card-title">🎯 Multiple Choice &amp; Matching</div>
+      <div id="mcq-area"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ FILL IN ══════════════ -->
+  <div id="tab-fill" class="panel">
+    <div class="card">
+      <div class="card-title">✏️ Fill in the Blank</div>
+      <div id="fill-area"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════ PROOFREAD ══════════════ -->
+  <div id="tab-proof" class="panel">
+    <div class="card">
+      <div class="card-title">🔍 Spot the Mistake!</div>
+      <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:16px;">Each sentence below has ONE wrong preposition. Tap the wrong word, then type the correct one! 🕵️‍♀️</p>
+      <div id="proof-area"></div>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<script>
+// ═══════════════════════════════════════
+//  DATA
+// ═══════════════════════════════════════
+const data = {
+  of: [
+    { adj:'proud',      ex:'I am proud of my sister for winning the science fair.' },
+    { adj:'ashamed',    ex:'She felt ashamed of herself for breaking the promise.' },
+    { adj:'scared',     ex:'He is scared of taking the exam alone.' },
+    { adj:'frightened', ex:'The little girl was frightened of the loud thunder.' },
+    { adj:'terrified',  ex:'I am terrified of giving a speech on stage.' },
+    { adj:'bored',      ex:'I am bored of doing the same exercises every day.' },
+    { adj:'tired',      ex:'She is tired of waiting for the bus every morning.' },
+    { adj:'sick',       ex:'I am sick of eating sandwiches for lunch!' },
+    { adj:'jealous',    ex:'He was jealous of his friend\'s new laptop.' },
+  ],
+  with: [
+    { adj:'disappointed', ex:'Her parents were disappointed with her careless mistakes.' },
+    { adj:'dissatisfied', ex:'I am dissatisfied with the slow service at this café.' },
+    { adj:'satisfied',    ex:'The teacher was satisfied with our group presentation.' },
+    { adj:'pleased',      ex:'She was pleased with her test results.' },
+    { adj:'delighted',    ex:'I am delighted with winning the spelling bee!' },
+    { adj:'furious',      ex:'He was furious with his brother for losing his book.' },
+    { adj:'angry',        ex:'I was angry with my friend for not keeping her promise.' },
+  ],
+  about: [
+    { adj:'worried',    ex:'My mum is worried about my health after I caught a cold.' },
+    { adj:'concerned',  ex:'The doctor was concerned about the patient\'s high temperature.' },
+    { adj:'anxious',    ex:'I feel anxious about the oral examination tomorrow.' },
+    { adj:'nervous',    ex:'She was nervous about performing in front of the whole school.' },
+    { adj:'upset',      ex:'I am upset about the way my friend spoke to me.' },
+    { adj:'sad',        ex:'He was sad about missing his best friend\'s birthday party.' },
+    { adj:'unhappy',    ex:'She was unhappy about not being chosen for the team.' },
+    { adj:'angry',      ex:'I am angry about losing my favourite book.' },
+    { adj:'furious',    ex:'She was furious about the unfair decision.' },
+    { adj:'excited',    ex:'We are excited about visiting Japan this summer!' },
+    { adj:'thrilled',   ex:'I am thrilled about getting the lead role in the play.' },
+    { adj:'curious',    ex:'She is curious about how black holes are formed.' },
+    { adj:'guilty',     ex:'He felt guilty about not telling the truth.' },
+    { adj:'confident',  ex:'I am confident about passing the interview.' },
+    { adj:'sorry',      ex:'I feel sorry about forgetting your birthday.' },
+  ],
+  by: [
+    { adj:'surprised',  ex:'We were surprised by the unexpected snowfall in April.' },
+    { adj:'amazed',     ex:'I was amazed by her stunning piano performance.' },
+    { adj:'shocked',    ex:'She was shocked by the rude comment from her classmate.' },
+    { adj:'impressed',  ex:'The judges were impressed by the creative artwork.' },
+    { adj:'puzzled',    ex:'He was puzzled by the strange question on the worksheet.' },
+    { adj:'confused',   ex:'I was confused by the complicated instructions.' },
+  ],
+};
+
+// Flatten all
+const allAdj = [];
+Object.entries(data).forEach(([prep, arr]) => arr.forEach(item => allAdj.push({...item, prep})));
+
+// ═══════════════════════════════════════
+//  STATE
+// ═══════════════════════════════════════
+let totalStars = 0, streak = 0, totalCorrect = 0;
+
+function updateScore(correct){
+  if(correct){ totalCorrect++; streak++; totalStars += streak >= 3 ? 2 : 1; }
+  else { streak = 0; }
+  document.getElementById('totalStars').textContent   = totalStars;
+  document.getElementById('streak').textContent       = streak;
+  document.getElementById('totalCorrect').textContent = totalCorrect;
+}
+
+// ═══════════════════════════════════════
+//  SPEECH
+// ═══════════════════════════════════════
+function speak(text){
+  if(!window.speechSynthesis) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-GB'; u.rate = 0.88;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
+}
+
+// ═══════════════════════════════════════
+//  CONFETTI
+// ═══════════════════════════════════════
+function confetti(){
+  const colours = ['#f4a7b9','#b89fd4','#7ec8b0','#f7c873','#e07a9a','#ffffff'];
+  for(let i=0;i<30;i++){
+    const d = document.createElement('div');
+    d.className='confetti-piece';
+    d.style.left = Math.random()*100+'vw';
+    d.style.top = '-10px';
+    d.style.background = colours[Math.floor(Math.random()*colours.length)];
+    d.style.animationDuration = (.8+Math.random()*.8)+'s';
+    d.style.animationDelay = (Math.random()*.5)+'s';
+    document.body.appendChild(d);
+    d.addEventListener('animationend', ()=>d.remove());
+  }
+}
+function floatEmoji(emoji, x, y){
+  const e = document.createElement('div');
+  e.className='reaction'; e.textContent=emoji;
+  e.style.left=x+'px'; e.style.top=y+'px';
+  document.body.appendChild(e);
+  e.addEventListener('animationend',()=>e.remove());
+}
+
+// ═══════════════════════════════════════
+//  TABS
+// ═══════════════════════════════════════
+function showTab(name){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  event.currentTarget.classList.add('active');
+  if(name==='mcq')  initMCQ();
+  if(name==='fill') initFill();
+  if(name==='proof')initProof();
+}
+
+// ═══════════════════════════════════════
+//  LEARN CARDS
+// ═══════════════════════════════════════
+function buildLearnCards(){
+  const grids = {of:'grid-of', with:'grid-with', about:'grid-about', by:'grid-by'};
+  Object.entries(grids).forEach(([prep, gridId])=>{
+    const grid = document.getElementById(gridId);
+    data[prep].forEach(item=>{
+      const c = document.createElement('div');
+      c.className=`adj-card ${prep}-card`;
+      c.innerHTML=`
+        <button class="hear-btn" onclick="speak('${item.adj} ${prep}. ${item.ex}');event.stopPropagation()">🔊</button>
+        <div class="adj-name">${item.adj}</div>
+        <div class="adj-prep">${item.adj} + ${prep}</div>
+        <div class="adj-example">${item.ex}</div>
+      `;
+      c.addEventListener('click',()=>c.classList.toggle('flipped'));
+      grid.appendChild(c);
+    });
+  });
+}
+buildLearnCards();
+
+// ═══════════════════════════════════════
+//  SHUFFLE
+// ═══════════════════════════════════════
+function shuffle(arr){ return [...arr].sort(()=>Math.random()-.5); }
+
+// ═══════════════════════════════════════
+//  MCQ — multiple choice + matching
+// ═══════════════════════════════════════
+let mcqQ=[], mcqIdx=0;
+
+function makeMCQQuestions(){
+  const qs = [];
+  // Type 1: Choose preposition
+  shuffle(allAdj).slice(0,6).forEach(item=>{
+    const wrong = shuffle(['of','with','about','by'].filter(p=>p!==item.prep)).slice(0,3);
+    const opts = shuffle([item.prep,...wrong]);
+    qs.push({
+      type:'prep',
+      stem:`She is <b>${item.adj}</b> _____ the situation.`,
+      answer: item.prep,
+      options: opts,
+      explanation: `"${item.adj}" pairs with <b>${item.prep}</b> — e.g. "${item.ex}"`,
+      speakAdj: item.adj, speakPrep: item.prep
+    });
+  });
+  // Type 2: Choose adjective
+  shuffle(allAdj).slice(0,5).forEach(item=>{
+    const samePrep = allAdj.filter(x=>x.prep===item.prep && x.adj!==item.adj);
+    const wrongs = shuffle(samePrep).slice(0,3).map(x=>x.adj);
+    if(wrongs.length<3){
+      const extra = shuffle(allAdj.filter(x=>x.adj!==item.adj)).slice(0,3-wrongs.length).map(x=>x.adj);
+      wrongs.push(...extra);
+    }
+    const opts = shuffle([item.adj,...wrongs.slice(0,3)]);
+    qs.push({
+      type:'adj',
+      stem:`I was _____ <b>${item.prep}</b> the news. (Meaning: ${getEmojiMeaning(item.adj)})`,
+      answer: item.adj,
+      options: opts,
+      explanation: `"${item.adj} ${item.prep}" — e.g. "${item.ex}"`,
+      speakAdj: item.adj, speakPrep: item.prep
+    });
+  });
+  return shuffle(qs);
+}
+
+function getEmojiMeaning(adj){
+  const map = {
+    proud:'feeling good about an achievement 🏆', ashamed:'feeling bad about your own behaviour 😳',
+    scared:'feeling fear 😱', frightened:'feeling fear 😨', terrified:'extremely scared 😰',
+    bored:'not finding something interesting 😴', tired:'having no energy 😫', sick:'fed up 🤢',
+    jealous:'wanting what someone else has 😒', disappointed:'feeling let down 😞',
+    dissatisfied:'not happy with something 😑', satisfied:'content with a result 😊',
+    pleased:'happy about something 🙂', delighted:'very happy 😄', furious:'very angry 😡',
+    angry:'feeling strong displeasure 😠', worried:'feeling uneasy about something 😟',
+    concerned:'caring about a problem 🤔', anxious:'feeling nervous 😬', nervous:'feeling uneasy 😰',
+    upset:'feeling sad or troubled 😢', sad:'unhappy 😔', unhappy:'not happy 😕',
+    excited:'feeling energetic anticipation 🤩', thrilled:'very excited 🥳', curious:'wanting to know more 🧐',
+    guilty:'feeling bad about something you did 😓', confident:'believing in yourself 💪',
+    sorry:'feeling regret 😔', surprised:'not expecting something 😮', amazed:'very surprised 🤯',
+    shocked:'very surprised in a bad way 😱', impressed:'admiring something 🌟',
+    puzzled:'finding something hard to understand 🤷', confused:'not understanding 😵'
+  };
+  return map[adj] || adj;
+}
+
+function initMCQ(){
+  mcqQ = makeMCQQuestions();
+  mcqIdx = 0;
+  renderMCQ();
+}
+
+function renderMCQ(){
+  const area = document.getElementById('mcq-area');
+  if(mcqIdx >= mcqQ.length){
+    area.innerHTML = `<div class="result-splash">
+      <div class="result-emoji">🎊</div>
+      <div class="result-title">Section Complete!</div>
+      <div class="result-score">You answered all questions in this section.</div>
+      <button class="restart-btn" onclick="initMCQ()">🔄 Try Again</button>
+    </div>`;
+    return;
+  }
+  const q = mcqQ[mcqIdx];
+  const dots = mcqQ.map((_,i)=>`<div class="prog-dot ${i<mcqIdx?'done':i===mcqIdx?'active':''}"></div>`).join('');
+  area.innerHTML = `
+    <div class="prog-dots">${dots}</div>
+    <div class="q-counter">Question ${mcqIdx+1} of ${mcqQ.length}</div>
+    <div class="q-stem">${q.stem}</div>
+    <div class="options-grid" id="opts-grid">
+      ${q.options.map(o=>`<button class="opt-btn" onclick="checkMCQ(this,'${o}',${JSON.stringify(q.answer).replace(/"/g,"'")},${JSON.stringify(q.explanation).replace(/"/g,"'")},'${q.speakAdj}','${q.speakPrep}')">${o}</button>`).join('')}
+    </div>
+    <div class="feedback-box" id="mcq-feedback"></div>
+    <div class="quiz-nav">
+      <div></div>
+      <button class="next-btn" id="mcq-next" onclick="mcqIdx++;renderMCQ()" style="display:none">Next ➡️</button>
+    </div>
+  `;
+}
+
+function checkMCQ(btn, chosen, answer, explanation, speakAdj, speakPrep){
+  const grid = document.getElementById('opts-grid');
+  grid.querySelectorAll('.opt-btn').forEach(b=>b.disabled=true);
+  const correct = chosen === answer;
+  btn.classList.add(correct?'correct':'wrong');
+  if(!correct) grid.querySelectorAll('.opt-btn').forEach(b=>{ if(b.textContent.trim()===answer) b.classList.add('correct'); });
+  const fb = document.getElementById('mcq-feedback');
+  fb.className = 'feedback-box '+(correct?'correct':'wrong');
+  fb.innerHTML = correct ? `✅ Correct! ${explanation}` : `❌ The answer is <b>${answer}</b>. ${explanation}`;
+  document.getElementById('mcq-next').style.display='inline-flex';
+  updateScore(correct);
+  if(correct){ confetti(); floatEmoji('⭐', btn.getBoundingClientRect().left, btn.getBoundingClientRect().top); }
+  speak(`${speakAdj} ${speakPrep}`);
+}
+
+// ═══════════════════════════════════════
+//  FILL IN BLANK
+// ═══════════════════════════════════════
+const fillSentences = [
+  { sent:'I am terrified ___ flying over mountains.', answer:'of', adjective:'terrified' },
+  { sent:'She was satisfied ___ the meal at the new restaurant.', answer:'with', adjective:'satisfied' },
+  { sent:'We are excited ___ the school trip to Japan next month.', answer:'about', adjective:'excited' },
+  { sent:'He was shocked ___ the loud bang from the street.', answer:'by', adjective:'shocked' },
+  { sent:'My grandmother is worried ___ my grandfather\'s health.', answer:'about', adjective:'worried' },
+  { sent:'I felt ashamed ___ myself after breaking my promise.', answer:'of', adjective:'ashamed' },
+  { sent:'They were impressed ___ the student\'s outstanding performance.', answer:'by', adjective:'impressed' },
+  { sent:'She is delighted ___ winning the art competition.', answer:'with', adjective:'delighted' },
+  { sent:'I am curious ___ how stars are born.', answer:'about', adjective:'curious' },
+  { sent:'He was furious ___ his younger brother for losing his bag.', answer:'with', adjective:'furious' },
+  { sent:'I feel guilty ___ not completing my homework on time.', answer:'about', adjective:'guilty' },
+  { sent:'She was amazed ___ the magician\'s incredible trick.', answer:'by', adjective:'amazed' },
+];
+
+let fillIdx=0, fillScore=0;
+
+function initFill(){
+  fillIdx=0; fillScore=0;
+  renderFill();
+}
+
+function renderFill(){
+  const area = document.getElementById('fill-area');
+  if(fillIdx>=fillSentences.length){
+    const pct = Math.round(fillScore/fillSentences.length*100);
+    area.innerHTML=`<div class="result-splash">
+      <div class="result-emoji">${pct>=80?'🌟':'💪'}</div>
+      <div class="result-title">${pct>=80?'Amazing!':'Keep practising!'}</div>
+      <div class="result-score">You scored <b>${fillScore}/${fillSentences.length}</b> (${pct}%)</div>
+      <div class="result-bar-wrap"><div class="result-bar" id="rbar" style="width:0%"></div></div>
+      <button class="restart-btn" onclick="initFill()" style="margin-top:16px">🔄 Try Again</button>
+    </div>`;
+    setTimeout(()=>{ const b=document.getElementById('rbar'); if(b) b.style.width=pct+'%'; },100);
+    if(pct>=80) confetti();
+    return;
+  }
+  const q = fillSentences[fillIdx];
+  const parts = q.sent.split('___');
+  const dots = fillSentences.map((_,i)=>`<div class="prog-dot ${i<fillIdx?'done':i===fillIdx?'active':''}"></div>`).join('');
+  area.innerHTML=`
+    <div class="prog-dots">${dots}</div>
+    <div class="q-counter">Question ${fillIdx+1} of ${fillSentences.length}</div>
+    <div class="q-stem">${parts[0]}<span class="blank">____</span>${parts[1]}</div>
+    <div style="margin-bottom:12px">
+      <input class="fill-input" id="fill-ans" placeholder="Type the preposition..." autocomplete="off" onkeydown="if(event.key==='Enter')submitFill()">
+    </div>
+    <div class="feedback-box" id="fill-fb"></div>
+    <div class="quiz-nav">
+      <div style="font-size:.82rem;color:var(--ink-soft);font-style:italic">Adjective: <b>${q.adjective}</b></div>
+      <div style="display:flex;gap:8px">
+        <button class="check-btn" onclick="submitFill()">Check ✅</button>
+        <button class="next-btn" id="fill-next" onclick="fillIdx++;renderFill()" style="display:none">Next ➡️</button>
+      </div>
+    </div>
+  `;
+  setTimeout(()=>document.getElementById('fill-ans')?.focus(),50);
+}
+
+function submitFill(){
+  const input = document.getElementById('fill-ans');
+  if(!input) return;
+  const val = input.value.trim().toLowerCase();
+  if(!val) return;
+  const q = fillSentences[fillIdx];
+  const correct = val === q.answer;
+  const fb = document.getElementById('fill-fb');
+  fb.className='feedback-box '+(correct?'correct':'wrong');
+  fb.innerHTML = correct ? `✅ Correct! The answer is <b>${q.answer}</b>.` : `❌ Not quite. The correct answer is <b>${q.answer}</b>. Remember: <i>${q.adjective}</i> + <b>${q.answer}</b>.`;
+  input.disabled=true;
+  document.querySelector('.check-btn').style.display='none';
+  document.getElementById('fill-next').style.display='inline-flex';
+  if(correct){ fillScore++; updateScore(true); confetti(); floatEmoji('🌸', 300, 300); }
+  else { updateScore(false); }
+  speak(`${q.adjective} ${q.answer}`);
+}
+
+// ═══════════════════════════════════════
+//  PROOFREADING
+// ═══════════════════════════════════════
+const proofData = [
+  { words:['I','am','proud','with','my','little','brother','for','winning','first','place.'], errorIdx:3, correct:'of',
+    hint:'"proud" always pairs with "of", not "with".' },
+  { words:['She','was','disappointed','about','the','quality','of','her','project.'], errorIdx:3, correct:'with',
+    hint:'"disappointed" is followed by "with" a person or thing — not "about".' },
+  { words:['He','felt','guilty','by','telling','a','lie','to','his','parents.'], errorIdx:3, correct:'about',
+    hint:'"guilty" always pairs with "about" + gerund.' },
+  { words:['They','were','surprised','of','the','unexpected','guest','at','the','party.'], errorIdx:3, correct:'by',
+    hint:'"surprised" is followed by "by" — it describes a cause.' },
+  { words:['I','am','anxious','with','the','results','of','my','exam.'], errorIdx:3, correct:'about',
+    hint:'"anxious" pairs with "about" a topic or situation.' },
+  { words:['She','was','impressed','about','the','singer\'s','beautiful','voice.'], errorIdx:3, correct:'by',
+    hint:'"impressed" is caused by something, so use "by".' },
+  { words:['We','are','excited','of','going','on','a','summer','holiday.'], errorIdx:3, correct:'about',
+    hint:'"excited" about a future event — not "of".' },
+  { words:['My','mum','is','concerned','by','my','eating','habits','lately.'], errorIdx:3, correct:'about',
+    hint:'"concerned" about a situation — not "by".' },
+  { words:['I','was','furious','about','my','brother','for','eating','my','lunch.'], errorIdx:3, correct:'with',
+    hint:'"furious with" a person — "furious about" a situation. Here the target is a person.' },
+  { words:['She','felt','ashamed','with','herself','after','the','argument.'], errorIdx:3, correct:'of',
+    hint:'"ashamed of" yourself — not "with".' },
+];
+
+let proofIdx=0, proofScore=0;
+
+function initProof(){
+  proofIdx=0; proofScore=0;
+  renderProof();
+}
+
+function renderProof(){
+  const area = document.getElementById('proof-area');
+  if(proofIdx>=proofData.length){
+    const pct=Math.round(proofScore/proofData.length*100);
+    area.innerHTML=`<div class="result-splash">
+      <div class="result-emoji">${pct>=80?'🔍':'🧐'}</div>
+      <div class="result-title">${pct>=80?'Sharp eyes!':'Keep practising!'}</div>
+      <div class="result-score">Proofreading score: <b>${proofScore}/${proofData.length}</b> (${pct}%)</div>
+      <div class="result-bar-wrap"><div class="result-bar" id="rbar2" style="width:0%"></div></div>
+      <button class="restart-btn" onclick="initProof()" style="margin-top:16px">🔄 Try Again</button>
+    </div>`;
+    setTimeout(()=>{ const b=document.getElementById('rbar2'); if(b) b.style.width=pct+'%'; },100);
+    if(pct>=80) confetti();
+    return;
+  }
+  const q = proofData[proofIdx];
+  const dots = proofData.map((_,i)=>`<div class="prog-dot ${i<proofIdx?'done':i===proofIdx?'active':''}"></div>`).join('');
+  let selectedIdx = null;
+
+  area.innerHTML=`
+    <div class="prog-dots">${dots}</div>
+    <div class="q-counter">Sentence ${proofIdx+1} of ${proofData.length}</div>
+    <p style="font-size:.88rem;color:var(--ink-soft);margin-bottom:10px">👆 Tap the word that has the <b>wrong preposition</b>:</p>
+    <div class="proof-sentence" id="proof-sent"></div>
+    <div class="proof-correction" id="proof-corr">
+      <p style="font-size:.9rem;font-weight:700;margin-bottom:8px">✏️ What should it be?</p>
+      <input class="corr-input" id="corr-inp" placeholder="Type the correct word..." autocomplete="off">
+      <button class="check-btn" onclick="submitProof()">Check ✅</button>
+      <p class="proof-hint" id="proof-hint" style="display:none"></p>
+    </div>
+    <div class="feedback-box" id="proof-fb"></div>
+    <div class="quiz-nav" style="justify-content:flex-end;margin-top:12px">
+      <button class="next-btn" id="proof-next" onclick="proofIdx++;renderProof()" style="display:none">Next ➡️</button>
+    </div>
+  `;
+
+  // Render words
+  const sentDiv = document.getElementById('proof-sent');
+  q.words.forEach((w,i)=>{
+    const span = document.createElement('span');
+    span.className='proof-word';
+    span.textContent = w+' ';
+    span.dataset.idx=i;
+    span.addEventListener('click',()=>{
+      if(document.getElementById('proof-fb').className.includes('correct') ||
+         document.getElementById('proof-fb').className.includes('wrong')) return;
+      document.querySelectorAll('.proof-word').forEach(s=>s.classList.remove('selected'));
+      span.classList.add('selected');
+      selectedIdx = i;
+      const corrDiv = document.getElementById('proof-corr');
+      corrDiv.classList.add('show');
+      setTimeout(()=>document.getElementById('corr-inp')?.focus(),50);
+    });
+    sentDiv.appendChild(span);
+  });
+
+  function submitProof(){
+    if(selectedIdx===null) return;
+    const inp = document.getElementById('corr-inp');
+    const val = inp.value.trim().toLowerCase();
+    if(!val) return;
+    const fb = document.getElementById('proof-fb');
+    const hint = document.getElementById('proof-hint');
+    const words = document.querySelectorAll('.proof-word');
+    const pickedRight = selectedIdx === q.errorIdx;
+    const correctedRight = val === q.correct;
+    const allRight = pickedRight && correctedRight;
+    words[q.errorIdx].classList.add(allRight?'correct-pick':'error-found');
+    if(selectedIdx !== q.errorIdx) words[selectedIdx].classList.add('error-found');
+    fb.className='feedback-box '+(allRight?'correct':'wrong');
+    if(allRight){
+      fb.innerHTML=`✅ Correct! <b>${q.words[q.errorIdx]}</b> → <b>${q.correct}</b>. ${q.hint}`;
+      proofScore++; updateScore(true); confetti();
+    } else if(pickedRight && !correctedRight){
+      fb.innerHTML=`👀 You found the right word, but the correction is <b>${q.correct}</b> (not "${val}"). ${q.hint}`;
+      updateScore(false);
+    } else {
+      fb.innerHTML=`❌ The error was in <b>"${q.words[q.errorIdx]}"</b> → should be <b>"${q.correct}"</b>. ${q.hint}`;
+      updateScore(false);
+    }
+    hint.textContent=q.hint; hint.style.display='block';
+    inp.disabled=true;
+    document.querySelector('#proof-area .check-btn').style.display='none';
+    document.getElementById('proof-next').style.display='inline-flex';
+    // Find the adjective just before the error word to speak the full phrase
+    const errorWord = q.words[q.errorIdx];
+    const adjBefore = q.errorIdx > 0 ? q.words[q.errorIdx - 1].replace(/[^a-zA-Z]/g,'') : '';
+    speak(`${adjBefore} ${q.correct}`);
+  }
+  // Expose submitProof to button
+  window.submitProof = submitProof;
+}
+
+// ═══════════════════════════════════════
+//  INITIALISE
+// ═══════════════════════════════════════
+initMCQ();
+initFill();
+initProof();
+</script>
+</body>
+</html>
